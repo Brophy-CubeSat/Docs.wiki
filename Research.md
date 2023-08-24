@@ -1,4 +1,3 @@
-# Research
 Researching is a big part of CubeSat. Right now, we are finding the parts that we need, ie. cameras. 
 
 Here's what you need to keep in mind when researching parts:
