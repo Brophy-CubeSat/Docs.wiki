@@ -1,1 +1,1 @@
-This page created by Brophy CubeSat.
+This page created by and for Brophy CubeSat.
